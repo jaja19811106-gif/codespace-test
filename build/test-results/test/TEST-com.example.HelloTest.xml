@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.HelloTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-08-15T23:55:55" hostname="codespaces-3ec9a1" time="0.04">
+  <properties/>
+  <testcase name="文字列の等価テスト" classname="com.example.HelloTest" time="0.04"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
